@@ -1,0 +1,8 @@
+Hi! This is my personal newspaper, "{{NAME}}". Claude researches and writes each issue, and I steer it from an Editor's office: the desks, their topics and length, a watchlist, notes to the editor. You can run your own, with your own topics, your own data and your own Claude usage.
+
+1. Open the link to my page that I'm sending with this.
+2. In a Claude chat, paste this:
+
+"Make me my own copy of the newspaper page at <PASTE THE LINK HERE>. Read it with read_shared_artifact. Then publish a new artifact of mine titled "My Morning Paper" with two files: index.html exactly as you read it, and editions/index.json containing {"editions":[],"generated":{}}. Declare these capabilities on it: db {}, user {"scopes":["profile"]}, sample {}, mcp {"servers":[{"server":"Claude Code Remote","tools":["fire_trigger"]}]}, and downloads true. Then give me the link to my copy."
+
+3. Open your copy, tap the desk icon, then the hat (the Editor's office). Name your paper, say who it's for and set up its desks. Under Newsroom setup, copy the setup prompt into a Claude chat to create your issue generator, and paste its id back in. Then press the new-issue button in the top bar.

@@ -1,0 +1,4 @@
+editions/
+fonts/
+__pycache__/
+*.pyc
